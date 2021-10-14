@@ -1,4 +1,4 @@
-This is th bash script I use to do the release of the project : 
+This is the bash script I use to do the release of the project : 
 
 ```
 #!/bin/bash
