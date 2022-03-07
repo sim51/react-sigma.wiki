@@ -1,1 +1,1 @@
-Welcome to the react-sigma-v2 wiki!
+Welcome to the react-sigma wiki!
