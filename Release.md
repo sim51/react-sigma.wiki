@@ -3,6 +3,7 @@ WHen all code is ready commit it
 Then run those commands :
 ```
 npm profile disable-2fa
+npm run build
 npm run lerna:publish
 npm profile enable-2fa auth-only
 ```
