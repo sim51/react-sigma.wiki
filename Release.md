@@ -1,18 +1,26 @@
-Firstly if you have enabled the 2FA on npm, you have to disable it for writes : 
+# Release process
+
+## Disable npm 2FA for publishing
+
+If you have enabled the 2FA on npm, you have to disable it for publishing : 
 ```
 npm profile disable-2fa
 npm profile enable-2fa auth-only
 ```
 
-Then when all code is ready commit it
+## Publish the version 
 
-Run those commands :
+If all the code is ready, commit it and then run those commands :
+
 ```
+cd project
 npm run build
 npm run lerna:publish
 ```
+Follow the instruction of lerna
 
-Then : 
+## Post publish
+
 - check the version on the example project as well as on the root and do npm install
 - update @react-sigma version on the website and do npm install
 - don't forget to update the changelog file
