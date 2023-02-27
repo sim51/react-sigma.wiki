@@ -25,3 +25,4 @@ Follow the instruction of lerna
 - update @react-sigma version on the website and do npm install
 - don't forget to update the changelog file
 - commit
+- update the code sandbox example : https://codesandbox.io/s/react-sigma-example-qlkqg8
