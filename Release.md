@@ -13,7 +13,6 @@ npm profile enable-2fa auth-only
 If all the code is ready, commit it and then run those commands :
 
 ```
-cd project
 npm run build
 npm run lerna:publish
 ```
@@ -21,8 +20,7 @@ Follow the instruction of lerna
 
 ## Post publish
 
-- check the version on the example project as well as on the root and do npm install
-- update @react-sigma version on the website and do npm install
+- Change versions: `npm run lerna:version 4.0.4 -- --force-publish --no-push --no-git-tag-version`
 - don't forget to update the changelog file
 - commit
 - update the code sandbox example : https://codesandbox.io/s/react-sigma-example-qlkqg8
