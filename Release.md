@@ -14,6 +14,7 @@ If all the code is ready, commit it and then run those commands :
 
 ```
 npm run lerna:version
+npm run clean
 npm run build
 npm run lerna:publish
 ```
